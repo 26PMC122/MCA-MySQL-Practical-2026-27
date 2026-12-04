@@ -1,15 +1,13 @@
-
-# Day 01 - MySQL Basics
+# Day 01 – MySQL Basics
 
 ## Objective
-To learn database creation, table creation and SQL constraints.
+To understand database creation, table creation and SQL constraints using MySQL.
 
 ## Practical Exercises
-
 1. Database Creation
-2. Department Table
-3. Student Table
-4. Course Table
+2. Department Table Creation
+3. Student Table Creation
+4. Course Table Creation
 5. Constraint Testing
 
 ## Concepts Covered
@@ -24,7 +22,8 @@ To learn database creation, table creation and SQL constraints.
 - CHECK
 
 ## Software Used
-MySQL and MySQL Workbench
+- MySQL
+- MySQL Workbench
 
 ## Learning Outcome
-Learned to create databases, tables and apply constraints using SQL.
+Learned to create databases, design tables and implement integrity constraints using SQL.

@@ -5,7 +5,7 @@ Purpose : Creates a table to store department details
 
 USE college_db;
 
-CREATE TABLE department
+CREATE TABLE IF NOT EXISTS department
 (
     department_id INT PRIMARY KEY AUTO_INCREMENT,
 

@@ -26,9 +26,9 @@ SELECT * FROM student;
 
 -- Insert valid course
 INSERT INTO course
-(course_name, duration, course_fee)
+(course_name, course_code, duration, course_fee)
 VALUES
-('Database Management', 6, 5000.00);
+('Database Management','BS1234', 6, 5000.00);
 
 -- Display courses
 SELECT * FROM course;
